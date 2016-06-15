@@ -25,4 +25,3 @@ Bug fixing and small UI enhancement
 * Discount, coupon
 * Shipping
 * Payment
-
