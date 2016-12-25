@@ -1,28 +1,18 @@
 # SimplCommerce Roadmap
 
-## Preview 1
-Re-model the products and variation, the UI might not change much, but the database structure will be flatten (the table product variation will be removed) #33
+## 1.0.0-RC (14-Feb-2017)
+[Items planned for 1.0.0-RC](https://github.com/simplcommerce/SimplCommerce/milestone/1)
 
-Complete features
-* Plugin framework
-* Localization
-* Manage product attribute and attribute group
-* Registration and manage my account
-* Product rating and review
-* Product link: related product, top self, cross self
+## 1.0.0 (28-Feb-2017)
+Stabilizing and bug fixing
+
+## After 1.0.0
 * Wishlish and comparision
-* Mobile friendly
-Bug fixing and small UI enhancements
-
-## Preview 2
-* Support theming
-* Email service
+* Theming
 * Discount, coupon
 * Shipping
 * Payment
 * Multi-vendor
-
-## Preview 3
-* Marketing campaigns
 * Stock management
+* Marketing campaigns
 ...
