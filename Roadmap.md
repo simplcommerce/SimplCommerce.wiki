@@ -4,7 +4,7 @@ Next features we will implement
 - [ ] Theming  
 - [ ] Discount/coupon  
 - [ ] Stock management  
-- [ ] Plugin stores (marketplace)
+- [ ] Plugins store (marketplace)
 - [ ] Shipping  
   - [ ] Integrate with [Giao hanh nhanh](https://giaohangnhanh.vn/)  
 - [ ] Payment  
