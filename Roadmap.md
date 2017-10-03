@@ -3,7 +3,7 @@
 Next features we will implement
 - [ ] Pricing rules    
 - [ ] Shipping  
-  - [ ] Integrate with [Giao hanh nhanh](https://giaohangnhanh.vn/)  
+  - [ ] Integrate shipping providers
 - [ ] Payment  
   - [ ] Paypal   
   - [ ] Momo
