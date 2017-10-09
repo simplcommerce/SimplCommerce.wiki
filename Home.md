@@ -6,6 +6,8 @@ Welcome to the SimplCommerce wiki!
 
 - [How to add new modules](How-to-add-new-modules)
 
+- [Theme development](Theme-development)
+
 - [How to add a new language](How-to-add-a-new-language)
 
 - [Roadmap](Roadmap)
