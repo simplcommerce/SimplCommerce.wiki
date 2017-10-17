@@ -1,12 +1,13 @@
 # SimplCommerce Roadmap
 
 Next features we will implement
-- [ ] Pricing rules    
+- [ ] Pricing rules
+- [ ] Theming    
 - [ ] Shipping  
   - [ ] Integrate shipping providers
 - [ ] Payment  
-  - [ ] Paypal   
+  - [ ] Paypal
+  - [ ] Stripe   
   - [ ] Momo
 - [ ] Stock management  
-- [ ] Theming 
 - [ ] Plugins store (marketplace)
