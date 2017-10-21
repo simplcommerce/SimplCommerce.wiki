@@ -31,3 +31,13 @@ Delete 2 files: Program.cs and Startup.cs then add a new file call "module.json"
 ```
 
 Congratulations, your module is ready and you can start adding module code.
+
+## Adding Angular module
+
+In the project folder/wwwroot/admin/ create your angular module. You can copy the existing module then modify it.
+
+Create controllers, views, service for your module.
+
+Register your js files by adding them to the SimplCommerce.Module.Core/Views/HomeAdmin/Index.cshtml
+
+Register your angular module to the SimplCommerce.Module.Core/wwwroot/admin/admin-app.js
