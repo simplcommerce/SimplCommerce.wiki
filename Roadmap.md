@@ -1,13 +1,18 @@
 # SimplCommerce Roadmap
 
-Next features we will implement
-- [ ] Pricing rules
-- [ ] Theming    
-- [ ] Shipping  
-  - [ ] Integrate shipping providers
+# 1.0 (Q1 2018)
+- [x] Pricing rules
+- [x] Theming    
+- [x] Shipping
+  - [x] Free ship
+  - [x] Table rate  
+  - [ ] Fedex
 - [ ] Payment  
-  - [ ] Paypal
+  - [x] Paypal
   - [ ] Stripe   
-  - [ ] Momo
-- [ ] Stock management  
-- [ ] Plugins store (marketplace)
+- [ ] Stock management
+
+## 1.1
+- [ ] Plugins/themes store (marketplace)
+- [ ] More payment gateways
+- [ ] More shipping providers
