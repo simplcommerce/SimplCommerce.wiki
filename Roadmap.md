@@ -1,18 +1,24 @@
 # SimplCommerce Roadmap
 
-# 1.0 (Q1 2018)
+# 1.0 (July-2018)
 - [x] Pricing rules
 - [x] Theming    
 - [x] Shipping
   - [x] Free ship
   - [x] Table rate  
   - [ ] Fedex
-- [ ] Payment  
+- [x] Payment  
   - [x] Paypal
-  - [ ] Stripe   
-- [ ] Stock management
+  - [x] Stripe   
+- [x] Stock management
 
-## 1.1
+## Future
 - [ ] Plugins/themes store (marketplace)
 - [ ] More payment gateways
 - [ ] More shipping providers
+- [ ] More pricing policies (discount rules)
+- [ ] Premium features
+  - [ ] Elastic search
+  - [ ] Advanced reports
+  - [ ] Products recommendation (ML)
+- [ ] Software as a service (at docker container level)
