@@ -1,6 +1,6 @@
 # SimplCommerce Roadmap
 
-# 1.0 (July-2018)
+## 1.0 (July-2018)
 - [x] Pricing rules
 - [x] Theming    
 - [x] Shipping
