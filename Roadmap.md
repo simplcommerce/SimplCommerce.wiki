@@ -21,4 +21,4 @@
   - [ ] Elastic search
   - [ ] Advanced reports
   - [ ] Products recommendation (ML)
-- [ ] Software as a service (at docker container level)
+- [ ] Software as a service at docker container level, maybe
